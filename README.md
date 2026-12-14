@@ -21,9 +21,13 @@ Kelvo Studio designs, launches and tunes AI voice agents that call and answer cu
 The transcript runs on the left. On the right, the agent captures structured data as the customer speaks and, once the call ends, triggers the follow-up work: calendar updated, WhatsApp confirmation sent, CRM note logged.
 
 > **Agent:** Namaste, main Sunrise Clinic ki AI assistant bol rahi hoon. Kya meri baat Rahul ji se ho rahi hai?
+>
 > **Customer:** Haan, bolo.
+>
 > **Agent:** Aapka kal ka 5 baje ka appointment Dr. Shah ke saath hai. Kya aap aa paayenge?
+>
 > **Customer:** Kal toh mushkil hai, kisi aur din ho sakta hai?
+>
 > **Agent:** Bilkul. Parson subah 11 baje ya shaam 6 baje slot khaali hai. Kaunsa theek rahega?
 
 ---
@@ -37,7 +41,7 @@ The transcript runs on the left. On the right, the agent captures structured dat
 Every call moves through four stages: **queue → dial → converse → log**.
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph Business["Your business"]
         CRM["CRM / sheet"]
         CAL["Calendar"]
